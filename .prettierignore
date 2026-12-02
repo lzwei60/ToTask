@@ -1,0 +1,9 @@
+node_modules/
+dist/
+output/
+.playwright-cli/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/icons/
+src-tauri/Cargo.lock
+package-lock.json
