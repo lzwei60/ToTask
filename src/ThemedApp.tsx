@@ -16,20 +16,17 @@ export default function ThemedApp() {
       theme={{
         algorithm: isDark ? darkAlgorithm : undefined,
         token: {
-          colorPrimary: isDark ? '#a391ef' : '#7861d9',
-          colorText: isDark ? '#eeedf4' : '#40394e',
-          colorTextSecondary: isDark ? '#c5c2d1' : '#71697e',
-          colorTextPlaceholder: isDark ? '#a5a2b5' : '#92899f',
-          colorBorder: isDark ? '#555366' : '#e2dcea',
-          ...(isDark && {
-            colorBgBase: '#15161c',
-            colorBgContainer: '#21222c',
-            colorBgElevated: '#292a36',
-            colorTextLightSolid: '#171321',
-          }),
+          colorPrimary: isDark ? '#a391ef' : '#654ca7',
+          colorText: isDark ? '#eeedf4' : '#302f2c',
+          colorTextSecondary: isDark ? '#c5c2d1' : '#55534f',
+          colorTextPlaceholder: isDark ? '#a5a2b5' : '#686660',
+          colorBorder: isDark ? '#555366' : '#837f86',
+          colorBgContainer: isDark ? '#21222c' : '#f8f7f2',
+          colorBgElevated: isDark ? '#292a36' : '#f8f7f2',
+          ...(isDark && { colorBgBase: '#15161c', colorTextLightSolid: '#171321' }),
           fontFamily:
             "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif",
-          fontSize: 13,
+          fontSize: 14,
           borderRadius: 8,
           controlHeight: 38,
           controlHeightSM: 30,
@@ -40,9 +37,9 @@ export default function ThemedApp() {
           Select: {
             optionPadding: '8px 10px',
             optionHeight: 36,
-            optionActiveBg: isDark ? '#2c2c3a' : '#f7f5fc',
-            optionSelectedBg: isDark ? '#403653' : '#eee8ff',
-            optionSelectedColor: isDark ? '#e2d8ff' : '#5c43ae',
+            optionActiveBg: isDark ? '#2c2c3a' : '#e7e6e1',
+            optionSelectedBg: isDark ? '#403653' : '#eeebf4',
+            optionSelectedColor: isDark ? '#e2d8ff' : '#654ca7',
           },
         },
       }}

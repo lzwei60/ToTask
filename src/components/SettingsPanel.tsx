@@ -229,7 +229,7 @@ export default function SettingsPanel({
           </p>
         )}
         <div className="modal-footer">
-          <span className="version">ToTask v0.1.0</span>
+          <span className="version">ToTask v0.1.1</span>
           <Button htmlType="button" onClick={() => void close()}>
             取消
           </Button>

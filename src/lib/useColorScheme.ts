@@ -27,7 +27,7 @@ export function useColorScheme() {
     document.documentElement.dataset.theme = scheme;
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', scheme === 'dark' ? '#15161c' : '#7861d9');
+      ?.setAttribute('content', scheme === 'dark' ? '#15161c' : '#efeee9');
   }, [scheme]);
 
   useEffect(() => {

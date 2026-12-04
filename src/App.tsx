@@ -527,7 +527,7 @@ export default function App({
           <button className="nav-item settings-nav" onClick={() => setSettingsOpen(true)}>
             <Settings size={18} />
             <span>偏好设置</span>
-            <span className="version">v0.1.0</span>
+            <span className="version">v0.1.1</span>
           </button>
         </div>
       </aside>
